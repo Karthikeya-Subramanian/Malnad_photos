@@ -1,0 +1,18 @@
+# secrets
+.smugmug_key
+.env
+# photos of people and downloaded/derived data
+ref*/
+friends/
+data/
+results/
+matches/
+*.jpg
+*.jpeg
+# generated / local
+results.csv
+contact_sheet.html
+*.log
+__pycache__/
+.DS_Store
+breif.md
